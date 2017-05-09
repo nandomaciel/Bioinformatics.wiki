@@ -20,7 +20,7 @@
 
 **Para copiar um arquivo do servidor para o computador local:**
 
-`scp -P [porta [user]@[ip]:[endereço_do_arquivo.txt] [destino_local]`
+`scp -P [porta] [user]@[ip]:[endereço_do_arquivo.txt] [destino_local]`
 
 `[senha]`
 
