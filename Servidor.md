@@ -29,3 +29,6 @@
 
 `scp -P [porta] -r usuario@dominio:./pasta /home/userlocal/pasta/`
 
+---
+
+**Para mandar arquivo do servidor para o computador local:**
