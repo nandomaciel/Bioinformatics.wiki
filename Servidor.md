@@ -1,5 +1,3 @@
-# Servidor
-
 **Para se conectar ao servidor:**
 
 `ssh -p [porta] usuario@dominio`
