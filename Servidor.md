@@ -1,3 +1,5 @@
+# Para se conectar ao servidor
+
 **Para se conectar ao servidor:**
 
 `ssh -p [porta] usuario@dominio`
@@ -29,6 +31,22 @@
 
 `scp -P [porta] -r usuario@dominio:./pasta /home/userlocal/pasta/`
 
+**Para mandar arquivo do servidor para o computador local:**
+
 ---
 
-**Para mandar arquivo do servidor para o computador local:**
+
+# Processos
+
+Para ver um processo utilize o comando `top` ou `htop`
+
+Para colocar o processo em segundo plano (_background_) `bg %[numero/nome do processo]`
+
+Para colocar o processo em primeiro plano (_foreground_) `fg %[numero/nome do processo]`
+
+Para matar o processo ativo atual `Ctrl + c`
+
+Pausar ou parar o processo ativo atual `Ctrl + z`
+
+Para listar os comandos interrompidos ou em execução `jobs` 
+
