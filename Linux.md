@@ -1,4 +1,17 @@
-# Para se conectar ao servidor
+# Comandos Básicos
+
+* cd  
+* ls
+* mv
+* rm
+* mkdir
+* rmdir
+* pwd
+* man
+* top
+* help
+
+# servidor
 
 **Para se conectar ao servidor:**
 
