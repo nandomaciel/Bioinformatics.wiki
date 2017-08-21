@@ -28,7 +28,7 @@
 
 **Para enviar uma pasta do computador local para o servidor:**
 
-`scp -P [porta] -r /pasta usuario@dominio`
+`scp -P [porta] -r /pasta usuario@dominio:./`
 
 ---
 
